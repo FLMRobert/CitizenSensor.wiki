@@ -12,7 +12,7 @@ Software
 * [RaspberryPi-HAT Firmware](https://github.com/FLMRobert/CitizenSensor/wiki/Home)
 
 Dokumentation
-* [CitizenSensor Bedienung](https://github.com/FLMRobert/CitizenSensor/wiki/Home)
+* [CitizenSensor Bedienung](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage-DE)
 * [CitizenSensor Gerät](https://github.com/FLMRobert/CitizenSensor/wiki/Home)
 * [CitizenSensor Werkzeuge](https://github.com/FLMRobert/CitizenSensor/wiki/Home)
 
