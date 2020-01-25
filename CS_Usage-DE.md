@@ -1,4 +1,4 @@
-[English version of this page](https://github.com/CitizenSensor/CitizenSensor/wiki/CS_Usage)
+[English version of this page](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage)
 
 # CitizenSensor Bedienung #
 
@@ -10,7 +10,7 @@ Die Genaugigkeit des Nitrat-Messwertes hängt stark davon ab, wie sorgfältig be
 
 Wir empfehlen daher die Hinweise in den nachfolgenden Anleitungen möglichst genau zu befolgen.
 
-- [Probennahme](https://github.com/CitizenSensor/CitizenSensor/wiki/CS_Usage_SoilSampling-DE)
-- [Probenaufbereitung](https://github.com/CitizenSensor/CitizenSensor/wiki/CS_Usage_SoilPreparation-DE)
-- [Nitratmessung](https://github.com/CitizenSensor/CitizenSensor/wiki/CS_Usage_Measurement-DE)
-- [Interpretation der Messwerte](https://github.com/CitizenSensor/CitizenSensor/wiki/CS_Usage_Interpretation-DE)
+- [Probennahme](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage_SoilSampling-DE)
+- [Probenaufbereitung](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage_SoilPreparation-DE)
+- [Nitratmessung](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage_Measurement-DE)
+- [Interpretation der Messwerte](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage_Interpretation-DE)
