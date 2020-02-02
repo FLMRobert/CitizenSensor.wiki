@@ -46,11 +46,10 @@ In der Bodenprobe sollten nur Steine enthalten sein, die kleiner sind als die Ab
 4. **Befestigungsring des Fleischwolfs abschrauben** und Lochscheibe entfernen. 
 
 5. **Bodenprobe portionsweise mit dem Fleischwolf durchdrehen:** 
-![Bodenprobe durchdrehen](https://github.com/FLMRobert/CitizenSensor/wiki/images/22000_PortionBoden.jpg?raw=true)
-![Gemahlene Bodenprobe](https://github.com/FLMRobert/CitizenSensor/wiki/images/22000_GemahlenerBoden.jpg?raw=true)
 Bodenprobe in den Einfülltrichter des Fleischwolfs einfüllen und durch Kurbeln zerkleinern.
 Es empfiehlt sich mit wenig Kraft zu kurbeln. Blockaden können gelöst werden, indem im Wechsel vorwärts und rückwärts gekurbelt wird.
-
+![Bodenprobe durchdrehen](https://github.com/FLMRobert/CitizenSensor/wiki/images/22000_PortionBoden.jpg?raw=true)
+![Gemahlene Bodenprobe](https://github.com/FLMRobert/CitizenSensor/wiki/images/22000_GemahlenerBoden.jpg?raw=true)
 Falls die gemahlene Bodenprobe noch zu große Erdbrocken enthält, sollte sie nochmals durch den Fleischwolf gedreht werden. Falls durch das Mahlen mit dem Fleischwolf zusammengepresste "Erdwürstchen" entstehen, können diese sehr einfach mit den Fingern zerbröselt werden.
 
 ## Vorgehensweise zur Reduktion der Probenmenge mit dem Probenteiler ## 
