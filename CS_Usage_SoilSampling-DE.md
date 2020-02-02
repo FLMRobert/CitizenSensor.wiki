@@ -20,9 +20,15 @@ Aus dieser Bodenprobe kann dann für die Nitrat-Messung eine Menge von 20 g entn
 
 ### Dreiteiliger Bohrstock ###
 
+![Bohrstock](https://github.com/FLMRobert/CitizenSensor/wiki/images/21000_Bohrstock.jpg?raw=true)
+_Bild 1: Bohrstock_
+
 Der Bohrstock sollte für die Einschlagtiefen 0-30 cm, 30-60 cm und 60-90 cm ausgelegt sein. Andere Bezeichnung für den Bohrstock sind "Nmin Bohrer" (=N mineralisch) oder "Pürckhauer".
 
 ### Schlaghammer ###
+
+![Schlaghammer](https://github.com/FLMRobert/CitizenSensor/wiki/images/21000_Schlaghammer.jpg?raw=true)
+_Bild 2: Schlaghammer_
 
 Der Schlaghammer dient zum Einschlagen des Bohrstocks in den Boden.
 
@@ -35,6 +41,9 @@ Das Messer bzw. der Schraubendreher dienen zum Auskratzen der Bodenprobe aus dem
 Steht für die Probennahme kein Bohrstock zur Verfügung, so kann die Bodenprobe alternativ auch mit einem Spaten entnommen werden. Stehen Bohrstock und Spaten zu Verfügung, dann wäre der Bohrstock das bevorzugte Werkzeug.    
 
 ### 3 beschriftete Kunststoffbeutel pro Probennahme ###
+
+![Kunststoffbeutel](https://github.com/FLMRobert/CitizenSensor/wiki/images/21000_Bodenprobe30-60.jpg?raw=true)
+_Bild 3: Kunststoffbeutel_
 
 Die Beutel sollten mit "0-30", "30-60" und "60-90" beschriftet werden. Idealerweise sollte auch der Ort und das Datum der Probennahme auf dem Beutel notiert werden.
 
@@ -56,11 +65,27 @@ An jedem Entnahmeort sollten folgende Schritte durchgeführt werden:
 
 3. Bohrstock senkrecht einstechen und mit dem Schlaghammer einschlagen. Bei der ersten Entnahme sollte der Bohrstock bis zur 30 cm Markierung eingeschlagen werden. Bei den weiteren Entnahmen beträgt die Einschlagtiefe 60 cm bzw. 90 cm
 
+![Bohrstock einstechen](https://github.com/FLMRobert/CitizenSensor/wiki/images/21000_BohrstockEinstechen.jpg?raw=true)
+_Bild 4: Bohrstock einstechen_
+
+![Bohrstock einschlagen](https://github.com/FLMRobert/CitizenSensor/wiki/images/21000_BohrstockEinschlagen.jpg?raw=true)
+_Bild 5: Bohrstock einschlagen_
+
+
 4. Bohrstock herausdrehen
+
+![Bohrstock herausdrehen](https://github.com/FLMRobert/CitizenSensor/wiki/images/21000_BohrstockHerausdrehen.jpg?raw=true)
+_Bild 6: Bohrstock herausdrehen_
 
 5. Die obersten 2-3 cm Bodenprobe sollten aus dem Bohrstock entfernt werden. Durch das Entfernen der obersten Schicht wird vermieden, dass die Probe durch Boden aus der angrenzenden Bodenschicht verfälscht wird.
 
+![Erdschicht entfernen](https://github.com/FLMRobert/CitizenSensor/wiki/images/21000_SchichtEntfernen.jpg?raw=true)
+_Bild 7: Erdschicht entfernen_
+
 6. Bohrkern mit einem Messer / Schraubendreher aus dem Bohrstock in den Probenbeutel auskratzen.
+
+![Bohrkern auskratzen](https://github.com/FLMRobert/CitizenSensor/wiki/images/21000_BohrkernEntnahme.jpg?raw=true)
+_Bild 7: Bohrkern auskratzen_
 
 ### Entnahme per Spaten ###
 
