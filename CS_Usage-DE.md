@@ -12,5 +12,6 @@ Wir empfehlen daher die Hinweise in den nachfolgenden Anleitungen möglichst gen
 
 - [Probennahme](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage_SoilSampling-DE)
 - [Probenaufbereitung](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage_SoilPreparation-DE)
+- [Vorbereitungen für die Nitratmessung](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage_Preparation-DE)
 - [Nitratmessung](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage_Measurement-DE)
 - [Interpretation der Messwerte](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage_Interpretation-DE)
