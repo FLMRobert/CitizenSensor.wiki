@@ -13,7 +13,7 @@ Software
 
 Dokumentation
 * [CitizenSensor Bedienung](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage-DE)
-* [CitizenSensor Gerät](https://github.com/FLMRobert/CitizenSensor/wiki/Home)
+* [CitizenSensor Gerät](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Device-DE)
 * [CitizenSensor Werkzeuge](https://github.com/FLMRobert/CitizenSensor/wiki/Home)
 
 Community

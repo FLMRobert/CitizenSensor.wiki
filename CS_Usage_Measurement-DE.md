@@ -30,14 +30,8 @@ Für die Nitratmessung werden folgende Geräte und Materialien benötigt:
 - CitizenSensor Gerät
 - Messelektrode
 - Kalibrierlösungen
-- Wässrige Lösung der Bodenprobe
-  
-  Details zur Herstellung der Wässrigen Lösung 
-
+- Filtrierte, wässrige Lösung der Bodenprobe
 - ISA Lösung
-
-    Details zur Herstellung der ISA Lösung
-
 
 ## Vorgehensweise bei der Nitratmessung ##
 
@@ -63,9 +57,11 @@ Die Einzelschritte der Kalibrierung sind:
 
 ### Nitratmessung ###
 
-Die Nitratmessung wird mit der wässrigen Lösung der Bodenprobe durchgeführt. Für die Messung muss zur wässrigen Lösung eine sogenannte Ionenverstärker-Lösung (ISA) hinzugegeben werden.
+Die Nitratmessung wird mit der filtrierten, wässrigen Lösung der Bodenprobe durchgeführt. Für die Messung muss zur wässrigen Lösung eine sogenannte Ionenverstärker-Lösung (ISA) hinzugegeben werden.
 
-Um die Kalibrierung zu starten, muss am CitizenSensor Gerät der Menüpunkt "Nitratmessung" ausgewählt werden. Das Gerät führt dann den Benutzer durch alle weiteren Schritte der Nitratmessung.
+[Details zur Herstellung der ISA Lösung](https://github.com/FLMRobert/CitizenSensor/wiki/CS_Usage_Preparation-DE).
+
+Um die Nitratmessung zu starten, muss am CitizenSensor Gerät der Menüpunkt "Nitratmessung" ausgewählt werden. Das Gerät führt dann den Benutzer durch alle weiteren Schritte der Nitratmessung.
 
 Die Einzelschritte der Nitratmessung sind: 
 - Kalibrierung der Waage
